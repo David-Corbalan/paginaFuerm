@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>ENAE Business School | FUERM</title>
-  <meta name="description" content="ENAE Business School: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Presentación | FUERM</title>
+  <meta name="description" content="Historia, objetivos, composición, gobierno y áreas de actuación de la Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,13 +55,13 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
         <ul class="nav__lista">
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="la-fundacion.html">La Fundación <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="presentacion.html">Presentación</a></li>
@@ -90,7 +90,7 @@
               <li><a href="http://www.enae.es/autoempleo">Autoempleo</a></li>
             </ul>
           </li>
-          <li class="nav__item nav__item--activo">
+          <li class="nav__item">
             <a class="nav__enlace" href="enae-business-school.html">ENAE Business School <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=M%C3%A1ster">Masters</a></li>
@@ -122,17 +122,22 @@
 
   <main>
     <!-- Cabecera de la página -->
-    <section class="portadilla portadilla--simple">
+    <section class="portadilla">
       <div class="contenedor">
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li aria-current="page">ENAE Business School</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="la-fundacion.html">La Fundación</a></li>
+              <li aria-current="page">Presentación</li>
             </ol>
           </nav>
-          <h1>ENAE Business School</h1>
-          <p class="portadilla__texto">La escuela de negocios de la Fundación.</p>
+          <span class="etiqueta">La Fundación</span>
+          <h1>Presentación</h1>
+          <p class="portadilla__texto">Fundación Universidad Empresa de la Región de Murcia: nexo de unión entre la universidad y la empresa desde 1988.</p>
+        </div>
+        <div class="portadilla__foto">
+          <img src="../img/fotos/dummy1.png" alt="Grupo de personas a la entrada de la sede de ENAE" width="576" height="325">
         </div>
       </div>
     </section>
@@ -140,28 +145,65 @@
     <div class="seccion interior">
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
+
           <section class="bloque">
-            <p>Uno de los principales compromisos de la Fundación Universidad Empresa es <strong>atender a las necesidades de especialización y capacitación de estudiantes, titulados universitarios, empresas e instituciones</strong> de la Región de Murcia.</p>
-            <p>A trav&eacute;s de nuestra escuela de negocios, ENAE Business School, ofrecemos una formaci&oacute;n de calidad, innovadora, pr&aacute;ctica y din&aacute;mica en el aprendizaje, dirigida a potenciar su desarrollo profesional y a facilitar su incorporaci&oacute;n al mercado laboral. Asimismo, respondemos a las <strong>necesidades espec&iacute;ficas de formaci&oacute;n</strong> de las empresas e instituciones mediante Programas In Company &nbsp;del m&aacute;s alto nivel,&nbsp;tanto por sus contenidos innovadores como por la&nbsp;flexibilidad&nbsp;de sus formatos.</p>
-            <p>Desde el &Aacute;rea de Formaci&oacute;n promovemos tambi&eacute;n el conocimiento y perfeccionamiento de lenguas extranjeras, un aspecto fundamental para completar una formaci&oacute;n de calidad y mantenerse al d&iacute;a en las diferentes disciplinas empresariales.</p>
+            <h2>Nuestra historia</h2>
+            <div class="historia">
+              <div class="historia__ano"><span>Desde</span><b>1988</b></div>
+              <p>La <strong>Fundación Universidad Empresa</strong> de la Región de Murcia nace en 1988 de la mano de la Universidad de Murcia, de la Cámara de Comercio, industria y navegación de la Región de Murcia, de la Confederación de empresarios de la Región de Murcia (CROEM), del Instituto de Fomento (INFO) y de un importante número de empresas a título individual. Posteriormente se sumó a esta lista la Universidad Politécnica de Cartagena en el momento en el que surge desgajada de la Universidad de Murcia.</p>
+            </div>
           </section>
+
           <section class="bloque">
-            <h2>¿En qué estás interesado?</h2>
-            <ul class="cursos">
-              <li><a href="http://www.enae.es/master/master-en-direccion-de-empresas-mba" target="_blank" rel="noopener"><img src="img/paginas/enae-1.jpg" alt="" width="391" height="125"><h3>MBA</h3><p>Nuestros programas MBA desarrollan competencias fundamentales para liderar con éxito la adaptación y transformación constante del mundo empresarial.</p><span class="enlace-flecha">Acceder <svg><use href="#i-flecha"/></svg></span></a></li>
-              <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=Curso" target="_blank" rel="noopener"><img src="img/paginas/enae-2.jpg" alt="" width="391" height="125"><h3>Cursos y Seminarios</h3><p>Organizamos cursos y seminarios especializados que sirven de eficaz complemento a la formación ejecutiva clásica.</p><span class="enlace-flecha">Acceder <svg><use href="#i-flecha"/></svg></span></a></li>
-              <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=M%C3%A1ster&amp;tipo-area%5B%5D=Estrategia%2C+Habilidades+Directivas+y+Organizaci%C3%B3n" target="_blank" rel="noopener"><img src="img/paginas/enae-3.jpg" alt="" width="391" height="125"><h3>Programas Máster</h3><p>Formación presencial y semipresencial del más alto nivel y reconocido prestigio internacional. El impulso necesario a tu carrera profesional.</p><span class="enlace-flecha">Acceder <svg><use href="#i-flecha"/></svg></span></a></li>
-              <li><a href="http://www.enae.es/empresas/formacion-a-medida" target="_blank" rel="noopener"><img src="img/paginas/enae-4.jpg" alt="" width="391" height="125"><h3>Formación In Company</h3><p>Adaptada a tus necesidades empresariales a través de programas que destacan por sus contenidos innovadores y la flexibilidad de sus formatos.</p><span class="enlace-flecha">Acceder <svg><use href="#i-flecha"/></svg></span></a></li>
+            <h2>Objetivos</h2>
+            <p>La Fundación Universidad Empresa tiene como objetivo principal fomentar la comunicación, el diálogo y las actuaciones conjuntas entre la Universidad y la empresa, así como la promoción y realización de toda clase de estudios e investigaciones de interés para ambas instituciones, contribuyendo así al crecimiento y desarrollo de la Región de Murcia.</p>
+            <blockquote class="destacada">Como objetivo principal fomentar la comunicación</blockquote>
+            <p>Las acciones prioritarias de la Fundación son todas aquellas actividades relacionadas con la formación de postgrado, directivos, empresarios y técnicos de empresa, la transferencia de investigación y desarrollo tecnológicos a las empresas, así como facilitar la empleabilidad de los titulados y el apoyo a la comunidad universitaria.</p>
+          </section>
+
+          <section class="bloque">
+            <h2>¿Quién la compone?</h2>
+            <p>La <strong>Fundación Universidad Empresa</strong> de la Región de Murcia está integrada por distintas entidades de carácter público y más de trescientas <a class="enlace-texto" href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">empresas asociadas</a> a título individual.</p>
+            <p>Las entidades representadas en los órganos de gobierno de la Fundación son:</p>
+            <ul class="entidades">
+              <li><svg><use href="#i-check"/></svg><span>Las Universidades públicas de la Región: la Universidad de Murcia y la Universidad Politécnica de Cartagena</span></li>
+              <li><svg><use href="#i-check"/></svg><span>La Confederación Regional de Organizaciones Empresariales. <strong>CROEM</strong></span></li>
+              <li><svg><use href="#i-check"/></svg><span>La Cámara de Comercio, Industria y Navegación de la Región de Murcia</span></li>
+              <li><svg><use href="#i-check"/></svg><span>El Ayuntamiento de Murcia</span></li>
+              <li><svg><use href="#i-check"/></svg><span>La Caja de Ahorros de Murcia. <strong>CAJAMURCIA</strong></span></li>
+              <li><svg><use href="#i-check"/></svg><span>Empresarios en representación de las empresas pertenecientes a la Fundación</span></li>
+            </ul>
+          </section>
+
+          <section class="bloque">
+            <div class="gobierno">
+              <h2>¿Quién la gobierna?</h2>
+              <p>El Patronato es el órgano que se ocupa del gobierno y la representación de la Fundación Universidad Empresa de la Región de Murcia y le corresponde cumplir los fines fundacionales y administrar los bienes y derechos que integran el patrimonio de la misma, manteniendo plenamente el rendimiento y utilidad de los mismos. En dicho Patronato se encuentran representadas todas las entidades que componen la Fundación.</p>
+              <a href="patronato.html" class="btn btn--blanco">Ver el Patronato <svg><use href="#i-flecha"/></svg></a>
+            </div>
+          </section>
+
+          <section class="bloque">
+            <h2>Áreas de actuación</h2>
+            <p>La Fundación Universidad Empresa de la Región de Murcia desarrolla su actividad a través de las siguientes áreas de actuación:</p>
+            <ul class="actuacion">
+              <li><a href="enae-business-school.html"><svg><use href="#i-formacion"/></svg><span>La Escuela de Negocios de Dirección y Administración de Empresas. ENAE Business School</span></a></li>
+              <li><a href="innovacion.html"><svg><use href="#i-innovacion"/></svg><span>Investigación e innovación empresarial</span></a></li>
+              <li><a href="empleo.html"><svg><use href="#i-empleo"/></svg><span>Servicio de empleo y Creación de empresas</span></a></li>
+              <li><a href="empresas-socias.html"><svg><use href="#i-empresas"/></svg><span>Atención a empresas socias</span></a></li>
             </ul>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de ENAE Business School">
-          <h2>ENAE Business School</h2>
+
+        <aside class="lateral" aria-label="Apartados de La Fundación">
+          <h2>La Fundación</h2>
           <ul>
-            <li><a href="enae-business-school.html" aria-current="page">ENAE Business School</a></li>
-            <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=M%C3%A1ster">Masters</a></li>
-            <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=Curso&amp;tipo-educacion%5B%5D=Seminarios">Cursos y Seminarios</a></li>
-            <li><a href="http://www.enae.es/empresas/formacion-a-medida">Formación a Medida</a></li>
+            <li><a href="presentacion.html" aria-current="page">Presentación</a></li>
+            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
+            <li><a href="patronato.html">Patronato</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
+            <li><a href="donde-estamos.html">Dónde estamos</a></li>
+            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
           </ul>
         </aside>
       </div>
@@ -209,8 +251,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -254,8 +296,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>

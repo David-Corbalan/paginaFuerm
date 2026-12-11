@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>Contacto | FUERM</title>
-  <meta name="description" content="Contacto: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Empresas Socias | FUERM</title>
+  <meta name="description" content="Empresas Socias: Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,8 +55,8 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
@@ -98,7 +98,7 @@
               <li><a href="http://www.enae.es/empresas/formacion-a-medida">Formación a Medida</a></li>
             </ul>
           </li>
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="empresas-socias.html">Empresas Socias <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="ventajas-de-asociarse.html">Ventajas de Asociarse</a></li>
@@ -127,12 +127,12 @@
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li aria-current="page">Contacto</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li aria-current="page">Empresas Socias</li>
             </ol>
           </nav>
-          <h1>Contacto</h1>
-          <p class="portadilla__texto">Formación, Innovación, Empresas Socias o Empleo: escríbenos.</p>
+          <h1>Empresas Socias</h1>
+          <p class="portadilla__texto">El vínculo entre las empresas que componen la Fundación y la propia Fundación.</p>
         </div>
       </div>
     </section>
@@ -141,44 +141,51 @@
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
           <section class="bloque">
-            <h2>Escríbenos</h2>
-            <p>Si desea más información de nuestros servicios (Formación, Innovación, Empresas Socias o Empleo) no dude en contactar con nosotros completando el siguiente formulario. Nos pondremos en contacto con usted a la mayor brevedad posible.</p>
-            <form class="formulario" id="formulario">
-              <label>Nombre *<input name="Nombre" required autocomplete="given-name"></label>
-              <label>Apellidos *<input name="Apellidos" required autocomplete="family-name"></label>
-              <label>Teléfono *<input name="Teléfono" type="tel" required autocomplete="tel"></label>
-              <label>Email *<input name="Email" type="email" required autocomplete="email"></label>
-              <label>Empresa<input name="Empresa" autocomplete="organization"></label>
-              <label>Cargo<input name="Cargo" autocomplete="organization-title"></label>
-              <label>Departamento<input name="Departamento"></label>
-              <label>País *<input name="País" required autocomplete="country-name" value="España"></label>
-              <label class="ancho">Comentario *<textarea name="Comentario" rows="5" required></textarea></label>
-              <label class="ancho acepto"><input type="checkbox" required> <span>Acepto las <a class="enlace-texto" href="aviso-legal.html">condiciones legales y la política de privacidad</a>.</span></label>
-              <div class="ancho">
-                <button class="btn btn--primario" type="submit">Enviar <svg><use href="#i-flecha"/></svg></button>
-                <p class="nota">Al enviar se abrirá tu programa de correo con el mensaje preparado para info@fuem.es.</p>
-              </div>
-            </form>
+            <h2>El vínculo con las empresas</h2>
+            <p>El área de atención a empresas socias pretende ser el vínculo entre las empresas que componen <strong>La Fundación Universidad Empresa</strong> y la propia Fundación. Entre sus objetivos podemos destacar los siguientes:</p>
+            <ul class="lista">
+ <li><svg><use href="#i-check"/></svg><span>Conocer las demandas de dichas empresas en todos los ámbitos de actuación de la Fundación Universidad Empresa y satisfacer dichas demandas</span></li>
+ <li><svg><use href="#i-check"/></svg><span>Proporcionar atención personalizada y trato preferencial a las empresas que pertenecen a la Fundación</span></li>
+ <li><svg><use href="#i-check"/></svg><span>Proveer formación e información a las empresas que confían en la Fundación</span></li>
+ <li><svg><use href="#i-check"/></svg><span>Procurar ventajas económicas y descuentos exclusivos a las empresas que pertenecen a la Fundación en base a convenios de colaboración establecidos con otras entidades</span></li>
+ <li><svg><use href="#i-check"/></svg><span>Apoyar para que las empresas que componen la Fundación Universidad Empresa sean más competitivas e innovadoras</span></li>
+ <li><svg><use href="#i-check"/></svg><span>Favorecer las sinergias y las relaciones entre las distintas empresas que componen nuestra Fundación</span></li>
+            </ul>
+            <p><a class="btn btn--primario" href="contacto.html">Solicitar más información <svg><use href="#i-flecha"/></svg></a></p>
           </section>
           <section class="bloque">
-            <h2>Puedes venir a vernos en</h2>
-            <ul class="datos">
-              <li><svg><use href="#i-pin"/></svg><span><strong>Fundación Universidad Empresa de la Región de Murcia</strong><br>Edificio ENAE, nº 13. Campus Universitario de Espinardo. 30100. Murcia (Spain)</span></li>
-              <li><svg><use href="#i-tel"/></svg><span><strong>Teléfono</strong><br>+34 968 899 899 / +34 868 884 136</span></li>
-              <li><svg><use href="#i-fax"/></svg><span><strong>Fax</strong><br>+34 868 884 133</span></li>
+            <h2>Algunas de nuestras empresas socias</h2>
+            <ul class="socios">
+              <li><a href="http://www.bancosantander.es/" target="_blank" rel="noopener"><img src="../img/socios/santander.jpg" alt="Banco Santander" width="87" height="60"></a></li>
+              <li><a href="http://www.elcorteingles.es" target="_blank" rel="noopener"><img src="../img/socios/eci.jpg" alt="El Corte Inglés" width="87" height="60"></a></li>
+              <li><a href="http://www.elpozo.es/" target="_blank" rel="noopener"><img src="../img/socios/elpozo.jpg" alt="ElPozo" width="87" height="60"></a></li>
+              <li><a href="https://www.hero.es" target="_blank" rel="noopener"><img src="../img/socios/hero_new.jpg" alt="Hero" width="87" height="60"></a></li>
+              <li><a href="http://www.danone.es/" target="_blank" rel="noopener"><img src="../img/socios/danone.jpg" alt="Danone" width="87" height="60"></a></li>
+              <li><a href="http://www.deloitte.es/" target="_blank" rel="noopener"><img src="../img/socios/deloitte_new.jpg" alt="Deloitte" width="87" height="60"></a></li>
+              <li><a href="https://www.hefame.es" target="_blank" rel="noopener"><img src="../img/socios/hefame.jpg" alt="Grupo Hefame" width="87" height="60"></a></li>
+              <li><a href="http://www.iberdrola.es/" target="_blank" rel="noopener"><img src="../img/socios/iberdrola.jpg" alt="Iberdrola" width="87" height="60"></a></li>
+              <li><a href="http://www.ibm.com/es/" target="_blank" rel="noopener"><img src="../img/socios/ibm.jpg" alt="IBM" width="87" height="60"></a></li>
+              <li><a href="http://www.garrigues.com/" target="_blank" rel="noopener"><img src="../img/socios/garrigues.jpg" alt="Garrigues" width="87" height="60"></a></li>
+              <li><a href="http://www.garciacarrion.es/es/" target="_blank" rel="noopener"><img src="../img/socios/jgc.jpg" alt="García Carrión" width="87" height="60"></a></li>
+              <li><a href="http://www.juver.com/" target="_blank" rel="noopener"><img src="../img/socios/juver.jpg" alt="Juver" width="87" height="60"></a></li>
+              <li><a href="http://www.lacaixa.es/" target="_blank" rel="noopener"><img src="../img/socios/lacaixa.jpg" alt="La Caixa" width="87" height="60"></a></li>
+              <li><a href="http://www.mapfre.es" target="_blank" rel="noopener"><img src="../img/socios/mapfre_1.jpg" alt="Mapfre" width="87" height="60"></a></li>
+              <li><a href="http://www.navantia.es/" target="_blank" rel="noopener"><img src="../img/socios/navantia.jpg" alt="Navantia" width="87" height="60"></a></li>
+              <li><a href="https://www.mercadona.es/" target="_blank" rel="noopener"><img src="../img/socios/mercadona.jpg" alt="Mercadona" width="87" height="60"></a></li>
+              <li><a href="http://www.nh-hoteles.es/" target="_blank" rel="noopener"><img src="../img/socios/nhhoteles.jpg" alt="NH Hoteles" width="87" height="60"></a></li>
+              <li><a href="http://www.otis.com/site/es-esl" target="_blank" rel="noopener"><img src="../img/socios/otis.jpg" alt="Otis" width="87" height="60"></a></li>
+              <li><a href="http://www.telefonica.es/" target="_blank" rel="noopener"><img src="../img/socios/telefonica.jpg" alt="Telefónica" width="87" height="60"></a></li>
+              <li><a href="http://www.repsol.com/" target="_blank" rel="noopener"><img src="../img/socios/repsol.jpg" alt="Repsol" width="87" height="60"></a></li>
             </ul>
+            <p><a class="enlace-texto" href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">Ver todas las empresas</a></p>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de La Fundación">
-          <h2>La Fundación</h2>
+        <aside class="lateral" aria-label="Apartados de Empresas Socias">
+          <h2>Empresas Socias</h2>
           <ul>
-            <li><a href="la-fundacion.html">La Fundación</a></li>
-            <li><a href="presentacion.html">Presentación</a></li>
-            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
-            <li><a href="patronato.html">Patronato</a></li>
-            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
-            <li><a href="donde-estamos.html">Dónde estamos</a></li>
-            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
+            <li><a href="empresas-socias.html" aria-current="page">Empresas Socias</a></li>
+            <li><a href="ventajas-de-asociarse.html">Ventajas de Asociarse</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">Empresas Asociadas</a></li>
           </ul>
         </aside>
       </div>
@@ -226,8 +233,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -271,9 +278,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/contacto.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>

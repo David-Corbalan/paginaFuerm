@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>La Fundación | FUERM</title>
-  <meta name="description" content="La Fundación: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Ventajas de Asociarse | FUERM</title>
+  <meta name="description" content="Ventajas de Asociarse: Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,13 +55,13 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
         <ul class="nav__lista">
-          <li class="nav__item nav__item--activo">
+          <li class="nav__item">
             <a class="nav__enlace" href="la-fundacion.html">La Fundación <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="presentacion.html">Presentación</a></li>
@@ -98,7 +98,7 @@
               <li><a href="http://www.enae.es/empresas/formacion-a-medida">Formación a Medida</a></li>
             </ul>
           </li>
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="empresas-socias.html">Empresas Socias <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="ventajas-de-asociarse.html">Ventajas de Asociarse</a></li>
@@ -127,12 +127,14 @@
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li aria-current="page">La Fundación</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="empresas-socias.html">Empresas Socias</a></li>
+              <li aria-current="page">Ventajas de Asociarse</li>
             </ol>
           </nav>
-          <h1>La Fundación</h1>
-          <p class="portadilla__texto">Nexo de unión entre la universidad y la empresa desde 1988.</p>
+          <span class="etiqueta">Empresas Socias</span>
+          <h1>Ventajas de Asociarse</h1>
+          <p class="portadilla__texto">Atención personalizada, reconocimiento, ventajas económicas y formación.</p>
         </div>
       </div>
     </section>
@@ -141,35 +143,37 @@
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
           <section class="bloque">
-            <h2>Nexo de unión</h2>
-            <p>La Fundación Universidad Empresa de la Región de Murcia fue <strong>creada en 1988</strong> como “<strong>Nexo de Unión entre la Universidad y la Empresa</strong>” por iniciativa de la Universidad de Murcia; la Cámara de Comercio, industria y navegación de la Región de Murcia; la Confederación de empresarios de la Región de Murcia (CROEM); el Instituto de Fomento (INFO) y un importante número de empresas a título individual. Diez años después, se suma a esta lista la Universidad Politécnica de Cartagena, oficialmente desligada de la Universidad de Murcia.</p>
-            <p>Hoy <strong>mantenemos los mismos objetivos</strong> de entonces: fomentar y desarrollar el conocimiento mutuo, el diálogo y la cooperación entre la Universidad y la Empresa para potenciar el emprendimiento, el crecimiento y el desarrollo económico de la Región de Murcia en particular, y de nuestro entorno social en general. Una misión que realizamos a través de tres grandes áreas de actuación:</p>
-          </section>
-          <section class="bloque">
-            <h2>Innovación, Empleo y Formación</h2>
-            <ul class="actuacion actuacion--3">
-              <li><a href="innovacion.html"><svg><use href="#i-innovacion"/></svg><span>Innovación</span></a></li>
-              <li><a href="empleo.html"><svg><use href="#i-empleo"/></svg><span>Empleo</span></a></li>
-              <li><a href="enae-business-school.html"><svg><use href="#i-formacion"/></svg><span>Formación</span></a></li>
+            <h2>Atención personalizada y trato preferencial</h2>
+            <ul class="lista">
+ <li><svg><use href="#i-check"/></svg><span><strong>Envío de información</strong> periódica y puntual sobre ofertas en formación, actividades y publicaciones de la Fundación. Acceda a los últimos newsletters.</span></li>
+ <li><svg><use href="#i-check"/></svg><span><strong>Selección de personal</strong>: La Fundación selecciona profesionales al servicio de su empresa.</span></li>
+ <li><svg><use href="#i-check"/></svg><span><strong>Consultoría y diagnóstico tecnológico</strong>. A través de nuestra área de I+D+i le ponemos en contacto con los más prestigiosos grupos de investigación y consultores tecnológicos.</span></li>
+ <li><svg><use href="#i-check"/></svg><span><strong>Cesión gratuita de nuestras instalaciones para reuniones de trabajo o de formación.</strong></span></li>
             </ul>
           </section>
           <section class="bloque">
-            <h2>Nuestra labor</h2>
-            <p>Nuestra labor no sería posible sin el apoyo y colaboración de más de <strong>300 instituciones públicas y privadas</strong> que suscriben nuestros valores fundacionales y apuestan por la actividad de la Fundación.</p>
-            <p>Actuamos como eje de transferencia de conocimiento e I+D+i entre la Universidad y la Empresa; fomentamos la inserción laboral de los graduados universitarios y de formación profesional reglada de la Región de Murcia, orientando sus trayectorias y vocaciones; gestionándoles prácticas y becas de movilidad internacional y apoyo al empleo. Y a través de <strong>ENAE Business School</strong>, nuestra escuela de negocios, respondemos a la demanda de formación especializada y lingüística adaptada a las necesidades del mercado laboral.</p>
-            <p>También apostamos por las ideas como fundamento del crecimiento económico y personal. Por eso invitamos a emprendedor@s, investigador@s y empresari@s a compartir con nosotros sus proyectos e iniciativas, bajo la firme promesa de apoyo integral.</p>
+            <h2>Reconocimiento público y publicidad</h2>
+            <ul class="lista lista--2">
+              <li><svg><use href="#i-check"/></svg><span><strong>Mención en las memorias y folletos editados</strong></span></li>
+              <li><svg><use href="#i-check"/></svg><span><strong>Inclusión dentro de nuestra web de un link</strong> a su página web.</span></li>
+            </ul>
+          </section>
+          <section class="bloque">
+            <h2>Ventajas económicas</h2>
+            <p>Descuentos de un 15 % sobre el importe total en los Cursos y Masters que impartimos en nuestra Escuela de Negocios <strong>ENAE Business School</strong>.</p>
+            <p>Deducciones fiscales de las cantidades aportadas a la Fundación Universidad Empresa.</p>
+          </section>
+          <section class="bloque">
+            <h2>Formación de alta dirección</h2>
+            <p>Seminarios exclusivos, jornadas de formación y desayunos de trabajo, impartidos por los mejores expertos en las distintas materias, totalmente gratuitos, destinados a los directivos de las empresas asociadas, que necesiten obtener los conocimientos y habilidades imprescindibles para el mejor desarrollo de su gestión. Con estos encuentros fomentamos el networking entre nuestros asociados.</p>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de La Fundación">
-          <h2>La Fundación</h2>
+        <aside class="lateral" aria-label="Apartados de Empresas Socias">
+          <h2>Empresas Socias</h2>
           <ul>
-            <li><a href="la-fundacion.html" aria-current="page">La Fundación</a></li>
-            <li><a href="presentacion.html">Presentación</a></li>
-            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
-            <li><a href="patronato.html">Patronato</a></li>
-            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
-            <li><a href="donde-estamos.html">Dónde estamos</a></li>
-            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
+            <li><a href="empresas-socias.html">Empresas Socias</a></li>
+            <li><a href="ventajas-de-asociarse.html" aria-current="page">Ventajas de Asociarse</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">Empresas Asociadas</a></li>
           </ul>
         </aside>
       </div>
@@ -217,8 +221,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -262,8 +266,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>

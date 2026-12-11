@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>Ventajas de Asociarse | FUERM</title>
-  <meta name="description" content="Ventajas de Asociarse: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Bolsa de empleo | FUERM</title>
+  <meta name="description" content="Bolsa de empleo: Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,8 +55,8 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
@@ -80,7 +80,7 @@
               <li><a href="programas-de-movilidad-transnacional.html">Programas de Movilidad Transnacional</a></li>
             </ul>
           </li>
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="empleo.html">Empleo <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="https://www.enae.es/master/master-en-direccion-de-personas-y-gestion-de-recursos-humanos">Gestión de RRHH</a></li>
@@ -98,7 +98,7 @@
               <li><a href="http://www.enae.es/empresas/formacion-a-medida">Formación a Medida</a></li>
             </ul>
           </li>
-          <li class="nav__item nav__item--activo">
+          <li class="nav__item">
             <a class="nav__enlace" href="empresas-socias.html">Empresas Socias <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="ventajas-de-asociarse.html">Ventajas de Asociarse</a></li>
@@ -122,19 +122,22 @@
 
   <main>
     <!-- Cabecera de la página -->
-    <section class="portadilla portadilla--simple">
+    <section class="portadilla" style="--foto: 260px">
       <div class="contenedor">
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li><a href="empresas-socias.html">Empresas Socias</a></li>
-              <li aria-current="page">Ventajas de Asociarse</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="empleo.html">Empleo</a></li>
+              <li aria-current="page">Bolsa de empleo</li>
             </ol>
           </nav>
-          <span class="etiqueta">Empresas Socias</span>
-          <h1>Ventajas de Asociarse</h1>
-          <p class="portadilla__texto">Atención personalizada, reconocimiento, ventajas económicas y formación.</p>
+          <span class="etiqueta">Empleo</span>
+          <h1>Bolsa de empleo</h1>
+          <p class="portadilla__texto">Gratuita y personalizada, para empresas y candidatos.</p>
+        </div>
+        <div class="portadilla__foto" style="aspect-ratio: 260 / 392">
+          <img src="../img/paginas/bolsa.jpg" alt="Retrato de un profesional" width="260" height="392">
         </div>
       </div>
     </section>
@@ -143,37 +146,28 @@
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
           <section class="bloque">
-            <h2>Atención personalizada y trato preferencial</h2>
-            <ul class="lista">
- <li><svg><use href="#i-check"/></svg><span><strong>Envío de información</strong> periódica y puntual sobre ofertas en formación, actividades y publicaciones de la Fundación. Acceda a los últimos newsletters.</span></li>
- <li><svg><use href="#i-check"/></svg><span><strong>Selección de personal</strong>: La Fundación selecciona profesionales al servicio de su empresa.</span></li>
- <li><svg><use href="#i-check"/></svg><span><strong>Consultoría y diagnóstico tecnológico</strong>. A través de nuestra área de I+D+i le ponemos en contacto con los más prestigiosos grupos de investigación y consultores tecnológicos.</span></li>
- <li><svg><use href="#i-check"/></svg><span><strong>Cesión gratuita de nuestras instalaciones para reuniones de trabajo o de formación.</strong></span></li>
-            </ul>
+            <h2>Un servicio gratuito y personalizado</h2>
+            <p>El servicio de Bolsa de Empleo de la Fundación Universidad Empresa de la Región de Murcia es <strong>totalmente gratuito</strong> y personalizado, tanto para las empresas ofertantes de empleo, como para los candidatos en búsqueda de nuevas oportunidades laborales o de un primer empleo.</p>
+            <blockquote class="destacada">Más de 400 ofertas gestionadas por la Fundación en el último año.</blockquote>
           </section>
           <section class="bloque">
-            <h2>Reconocimiento público y publicidad</h2>
-            <ul class="lista lista--2">
-              <li><svg><use href="#i-check"/></svg><span><strong>Mención en las memorias y folletos editados</strong></span></li>
-              <li><svg><use href="#i-check"/></svg><span><strong>Inclusión dentro de nuestra web de un link</strong> a su página web.</span></li>
-            </ul>
+            <h2>Candidatos</h2>
+            <p>Tras registrarse en la Bolsa de Empleo y activar su candidatura, los candidatos tendrán acceso a las ofertas de empleo que la Fundación gestiona cada año.</p>
           </section>
           <section class="bloque">
-            <h2>Ventajas económicas</h2>
-            <p>Descuentos de un 15 % sobre el importe total en los Cursos y Masters que impartimos en nuestra Escuela de Negocios <strong>ENAE Business School</strong>.</p>
-            <p>Deducciones fiscales de las cantidades aportadas a la Fundación Universidad Empresa.</p>
-          </section>
-          <section class="bloque">
-            <h2>Formación de alta dirección</h2>
-            <p>Seminarios exclusivos, jornadas de formación y desayunos de trabajo, impartidos por los mejores expertos en las distintas materias, totalmente gratuitos, destinados a los directivos de las empresas asociadas, que necesiten obtener los conocimientos y habilidades imprescindibles para el mejor desarrollo de su gestión. Con estos encuentros fomentamos el networking entre nuestros asociados.</p>
+            <h2>Empresas</h2>
+            <p>Para las empresas, el proceso es igual de simple y efectivo. Solo tienen que darse de alta en el Servicio a Empresas de Bolsa de Empleo para acceder, rápida y eficazmente, a los(as) profesionales que mejor se adapten a sus necesidades.</p>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de Empresas Socias">
-          <h2>Empresas Socias</h2>
+        <aside class="lateral" aria-label="Apartados de Empleo">
+          <h2>Empleo</h2>
           <ul>
-            <li><a href="empresas-socias.html">Empresas Socias</a></li>
-            <li><a href="ventajas-de-asociarse.html" aria-current="page">Ventajas de Asociarse</a></li>
-            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">Empresas Asociadas</a></li>
+            <li><a href="empleo.html">Empleo</a></li>
+            <li><a href="https://www.enae.es/master/master-en-direccion-de-personas-y-gestion-de-recursos-humanos">Gestión de RRHH</a></li>
+            <li><a href="bolsa-de-empleo.html" aria-current="page">Bolsa de empleo</a></li>
+            <li><a href="programa-de-practicas.html">Programa de Prácticas</a></li>
+            <li><a href="http://www.enae.es/alumnos/foros">Foros</a></li>
+            <li><a href="http://www.enae.es/autoempleo">Autoempleo</a></li>
           </ul>
         </aside>
       </div>
@@ -221,8 +215,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -266,8 +260,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>

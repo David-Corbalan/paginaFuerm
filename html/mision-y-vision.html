@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>Bolsa de empleo | FUERM</title>
-  <meta name="description" content="Bolsa de empleo: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Misión y Visión | FUERM</title>
+  <meta name="description" content="Misión y Visión: Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,13 +55,13 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
         <ul class="nav__lista">
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="la-fundacion.html">La Fundación <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="presentacion.html">Presentación</a></li>
@@ -80,7 +80,7 @@
               <li><a href="programas-de-movilidad-transnacional.html">Programas de Movilidad Transnacional</a></li>
             </ul>
           </li>
-          <li class="nav__item nav__item--activo">
+          <li class="nav__item">
             <a class="nav__enlace" href="empleo.html">Empleo <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="https://www.enae.es/master/master-en-direccion-de-personas-y-gestion-de-recursos-humanos">Gestión de RRHH</a></li>
@@ -122,22 +122,22 @@
 
   <main>
     <!-- Cabecera de la página -->
-    <section class="portadilla" style="--foto: 260px">
+    <section class="portadilla" style="--foto: 270px">
       <div class="contenedor">
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li><a href="empleo.html">Empleo</a></li>
-              <li aria-current="page">Bolsa de empleo</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="la-fundacion.html">La Fundación</a></li>
+              <li aria-current="page">Misión y Visión</li>
             </ol>
           </nav>
-          <span class="etiqueta">Empleo</span>
-          <h1>Bolsa de empleo</h1>
-          <p class="portadilla__texto">Gratuita y personalizada, para empresas y candidatos.</p>
+          <span class="etiqueta">La Fundación</span>
+          <h1>Misión y Visión</h1>
+          <p class="portadilla__texto">Centro de información, asesoría y coordinación entre la universidad y la empresa.</p>
         </div>
-        <div class="portadilla__foto" style="aspect-ratio: 260 / 392">
-          <img src="img/paginas/bolsa.jpg" alt="Retrato de un profesional" width="260" height="392">
+        <div class="portadilla__foto" style="aspect-ratio: 270 / 181">
+          <img src="../img/paginas/mision.jpg" alt="Vista del edificio de la Fundación" width="270" height="181">
         </div>
       </div>
     </section>
@@ -146,28 +146,49 @@
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
           <section class="bloque">
-            <h2>Un servicio gratuito y personalizado</h2>
-            <p>El servicio de Bolsa de Empleo de la Fundación Universidad Empresa de la Región de Murcia es <strong>totalmente gratuito</strong> y personalizado, tanto para las empresas ofertantes de empleo, como para los candidatos en búsqueda de nuevas oportunidades laborales o de un primer empleo.</p>
-            <blockquote class="destacada">Más de 400 ofertas gestionadas por la Fundación en el último año.</blockquote>
+            <h2>Misión</h2>
+            <p>La misión de la Fundación es actuar como <strong>centro de información, asesoría y coordinación</strong> entre la <strong>Universidad</strong> -y otros Centros de investigación y Formación- y la <strong>Empresa</strong>, con especial incidencia en la Innovación, el Empleo y la <strong>Formación</strong>.</p>
           </section>
           <section class="bloque">
-            <h2>Candidatos</h2>
-            <p>Tras registrarse en la Bolsa de Empleo y activar su candidatura, los candidatos tendrán acceso a las ofertas de empleo que la Fundación gestiona cada año.</p>
+            <h2>Actuaciones por Áreas</h2>
+            <h3>Innovación</h3>
+            <ul class="lista">
+              <li><svg><use href="#i-check"/></svg><span><strong>Fomentar e instrumentar la transferencia de tecnología</strong> y de resultados de la investigación hacia las empresas, las Administraciones públicas y la sociedad murciana en general.</span></li>
+              <li><svg><use href="#i-check"/></svg><span><strong>Canalizar iniciativas de investigación, transferencia de resultados, servicios y asistencia</strong> de profesores, grupos de investigación, departamentos, institutos y otros centros universitarios, hacia las empresas y entidades públicas, asumiendo las tareas de promocionar, gestionar, incluso negociar, participar en concursos públicos, y suscribir convenios, contratos y acuerdos de colaboración, asesoramiento, prestación de servicios y apoyo tecnológico.</span></li>
+            </ul>
           </section>
           <section class="bloque">
-            <h2>Empresas</h2>
-            <p>Para las empresas, el proceso es igual de simple y efectivo. Solo tienen que darse de alta en el Servicio a Empresas de Bolsa de Empleo para acceder, rápida y eficazmente, a los(as) profesionales que mejor se adapten a sus necesidades.</p>
+            <h3>Empleo</h3>
+            <ul class="lista">
+              <li><svg><use href="#i-check"/></svg><span><strong>Desarrollar acciones que favorezcan la</strong> especialización, las posibilidades de <strong>inserción laboral</strong>, la mejora de empleo, el autoempleo y el emprendimiento de estudiantes y profesionales de la Región de Murcia.</span></li>
+              <li><svg><use href="#i-check"/></svg><span><strong>Garantizar a las empresas</strong> presentes en la Región de Murcia la rapidez y efectividad necesarias en la <strong>gestión de sus demandas de profesionales</strong>.</span></li>
+              <li><svg><use href="#i-check"/></svg><span><strong>Capacitar a los estudiantes y profesionales</strong> para el óptimo desempeño de su profesión, mediante acciones específicas que faciliten el <strong>acceso al empleo y la reinserción laboral,</strong> y aseguren la actualización permanente de sus competencias profesionales y, cuando sea necesario, faciliten la readaptación profesional.</span></li>
+            </ul>
+          </section>
+          <section class="bloque">
+            <h3>Formación</h3>
+            <ul class="lista">
+              <li><svg><use href="#i-check"/></svg><span><strong>Mejorar la formación, el conocimiento de idiomas y el uso de las nuevas tecnologías</strong> mediante una formación de calidad, innovadora, práctica y dinámica en el aprendizaje acorde con nuestros valores fundamentales, firmemente asentados en aspectos humanísticos y emprendedores.</span></li>
+              <li><svg><use href="#i-check"/></svg><span><strong>Promover y facilitar la movilidad e internacionalización</strong> de los emprendedores de la Región de Murcia.</span></li>
+            </ul>
+          </section>
+          <section class="bloque">
+            <div class="gobierno">
+              <h2>Visión</h2>
+              <p>Nuestra visión es alcanzar el reconocimiento como institución fundamental en las relaciones entre el mundo universitario y el mundo empresarial y las administraciones públicas, para contribuir al impulso y desarrollo de las empresas presentes en la Región de Murcia en particular, y de nuestro entorno social en general.</p>
+            </div>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de Empleo">
-          <h2>Empleo</h2>
+        <aside class="lateral" aria-label="Apartados de La Fundación">
+          <h2>La Fundación</h2>
           <ul>
-            <li><a href="empleo.html">Empleo</a></li>
-            <li><a href="https://www.enae.es/master/master-en-direccion-de-personas-y-gestion-de-recursos-humanos">Gestión de RRHH</a></li>
-            <li><a href="bolsa-de-empleo.html" aria-current="page">Bolsa de empleo</a></li>
-            <li><a href="programa-de-practicas.html">Programa de Prácticas</a></li>
-            <li><a href="http://www.enae.es/alumnos/foros">Foros</a></li>
-            <li><a href="http://www.enae.es/autoempleo">Autoempleo</a></li>
+            <li><a href="la-fundacion.html">La Fundación</a></li>
+            <li><a href="presentacion.html">Presentación</a></li>
+            <li><a href="mision-y-vision.html" aria-current="page">Misión y Visión</a></li>
+            <li><a href="patronato.html">Patronato</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
+            <li><a href="donde-estamos.html">Dónde estamos</a></li>
+            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
           </ul>
         </aside>
       </div>
@@ -215,8 +236,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -260,8 +281,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>

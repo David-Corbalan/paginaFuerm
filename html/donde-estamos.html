@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
-  <title>Innovación | FUERM</title>
-  <meta name="description" content="Innovación: Fundación Universidad Empresa de la Región de Murcia.">
+  <title>Dónde estamos | FUERM</title>
+  <meta name="description" content="Dónde estamos: Fundación Universidad Empresa de la Región de Murcia.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css">
   <script>
     // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
     document.documentElement.classList.add('anim-pendiente');
@@ -47,7 +47,7 @@
       <div class="topbar__enlaces">
         <a href="http://www.enae.es">ENAE</a>
         <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
-        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+        <a href="https://www.fuem.es/en"><img src="../img/en.png" alt="" class="bandera">English</a>
       </div>
     </div>
   </div>
@@ -55,13 +55,13 @@
   <!-- Cabecera y navegación -->
   <header class="cabecera">
     <div class="contenedor">
-      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
-        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      <a href="../index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
         <ul class="nav__lista">
-          <li class="nav__item">
+          <li class="nav__item nav__item--activo">
             <a class="nav__enlace" href="la-fundacion.html">La Fundación <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="presentacion.html">Presentación</a></li>
@@ -72,7 +72,7 @@
               <li><a href="politica-de-calidad.html">Política de calidad</a></li>
             </ul>
           </li>
-          <li class="nav__item nav__item--activo">
+          <li class="nav__item">
             <a class="nav__enlace" href="innovacion.html">Innovación <svg><use href="#i-chevron"/></svg></a>
             <ul class="submenu">
               <li><a href="innovacion-empresarial.html">Innovación empresarial</a></li>
@@ -127,12 +127,14 @@
         <div>
           <nav class="migas" aria-label="Ruta de navegación">
             <ol>
-              <li><a href="index.html">Inicio</a></li>
-              <li aria-current="page">Innovación</li>
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="la-fundacion.html">La Fundación</a></li>
+              <li aria-current="page">Dónde estamos</li>
             </ol>
           </nav>
-          <h1>Innovación</h1>
-          <p class="portadilla__texto">Programas de financiación nacionales e internacionales para empresas e instituciones.</p>
+          <span class="etiqueta">La Fundación</span>
+          <h1>Dónde estamos</h1>
+          <p class="portadilla__texto">Edificio ENAE Business School, Campus Universitario de Espinardo, Murcia.</p>
         </div>
       </div>
     </section>
@@ -141,29 +143,30 @@
       <div class="contenedor interior__rejilla">
         <div class="interior__contenido">
           <section class="bloque">
-            <img class="banner" src="img/paginas/innovacion.jpg" alt="Programas de innovación ENAE" width="590" height="207">
-            <h2>Financiación para sus proyectos</h2>
-            <p>Nuestra experiencia en programas de financiación nacionales e internacionales garantizan nuestro alto grado de éxito en la obtención de financiación, tanto para proyectos de <strong>I+D e Innovación Empresarial</strong> como para proyectos de ámbito social y económico.</p>
-            <p>Más de un centenar de empresas se han beneficiado de nuestra capacidad de captación de fondos para la implantación de proyectos estratégicos y de <strong>I+D+I a nivel regional y nacional</strong>.</p>
-            <blockquote class="destacada">Colaboramos con empresas y con las instituciones públicas y privadas en un amplio abanico de campos temáticos</blockquote>
-            <p>A nivel internacional, colaboramos con empresas y con las instituciones públicas y privadas en un amplio abanico de campos temáticos, tales como medioambiente, empleo, gestión del conocimiento, I+D, y en definitiva, cualquiera que mejore la eficiencia de la gestión de la administración local o regional y la competitividad de los sectores productivos.</p>
+            <h2>Cómo llegar</h2>
+            <div class="mapa"><iframe title="Mapa: Fundación Universidad Empresa, Campus de Espinardo" loading="lazy" src="https://www.google.com/maps?q=Fundaci%C3%B3n+Universidad+Empresa+de+la+Regi%C3%B3n+de+Murcia,+Campus+de+Espinardo&amp;output=embed"></iframe></div>
+            <p><a class="enlace-texto" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fundaci%C3%B3n+Universidad+Empresa+de+la+Regi%C3%B3n+de+Murcia">Ver mapa más grande</a></p>
           </section>
           <section class="bloque">
-            <h2>Programas</h2>
-            <ul class="actuacion actuacion--3">
-              <li><a href="innovacion-empresarial.html"><svg><use href="#i-innovacion"/></svg><span>Innovación empresarial</span></a></li>
-              <li><a href="programas-internacionales.html"><svg><use href="#i-proyectos"/></svg><span>Programas Internacionales</span></a></li>
-              <li><a href="programas-de-movilidad-transnacional.html"><svg><use href="#i-becas"/></svg><span>Programas de Movilidad Transnacional</span></a></li>
+            <h2>Fundación Universidad Empresa de la Región de Murcia</h2>
+            <ul class="datos">
+              <li><svg><use href="#i-pin"/></svg><span><strong>Dirección</strong><br>Edificio ENAE Business School<br>Campus universitario de Espinardo, 13.<br>30100 Murcia, España</span></li>
+              <li><svg><use href="#i-tel"/></svg><span><strong>Teléfono</strong><br><a href="tel:+34968899899">+34 968 899 899</a></span></li>
+              <li><svg><use href="#i-mail"/></svg><span><strong>E-mail</strong><br><a href="mailto:info@fuem.es">info@fuem.es</a></span></li>
+              <li><svg><use href="#i-blog"/></svg><span><strong>Twitter</strong><br><a href="http://twitter.com/enaebusiness" target="_blank" rel="noopener">@ENAEbusiness</a></span></li>
             </ul>
           </section>
         </div>
-        <aside class="lateral" aria-label="Apartados de Innovación">
-          <h2>Innovación</h2>
+        <aside class="lateral" aria-label="Apartados de La Fundación">
+          <h2>La Fundación</h2>
           <ul>
-            <li><a href="innovacion.html" aria-current="page">Innovación</a></li>
-            <li><a href="innovacion-empresarial.html">Innovación empresarial</a></li>
-            <li><a href="programas-internacionales.html">Programas Internacionales</a></li>
-            <li><a href="programas-de-movilidad-transnacional.html">Movilidad Transnacional</a></li>
+            <li><a href="la-fundacion.html">La Fundación</a></li>
+            <li><a href="presentacion.html">Presentación</a></li>
+            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
+            <li><a href="patronato.html">Patronato</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
+            <li><a href="donde-estamos.html" aria-current="page">Dónde estamos</a></li>
+            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
           </ul>
         </aside>
       </div>
@@ -211,8 +214,8 @@
     <div class="contenedor">
       <div class="pie__grid">
         <div>
-          <a href="index.html" class="pie__logo">
-            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          <a href="../index.html" class="pie__logo">
+            <img src="../img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
           </a>
           <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
         </div>
@@ -256,8 +259,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/vendor/anime.umd.min.js"></script>
-  <script src="js/animaciones.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/anime.umd.min.js"></script>
+  <script src="../js/animaciones.js"></script>
 </body>
 </html>
