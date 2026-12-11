@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">  <!-- Prototipo: que los buscadores no lo indexen -->
+  <title>Dónde estamos | FUERM</title>
+  <meta name="description" content="Dónde estamos: Fundación Universidad Empresa de la Región de Murcia.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Oculta el contenido hasta que las animaciones estén listas (como máximo 2 s)
+    document.documentElement.classList.add('anim-pendiente');
+    setTimeout(function () { document.documentElement.classList.remove('anim-pendiente'); }, 2000);
+  </script>
+</head>
+<body>
+
+  <!-- Iconos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-fax" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-formacion" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-empleo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-innovacion" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></symbol>
+    <symbol id="i-empresas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></symbol>
+    <symbol id="i-proyectos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></symbol>
+    <symbol id="i-becas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13 7 22l5-3 5 3-1.2-9"/></symbol>
+    <symbol id="i-blog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="contenedor">
+      <span class="topbar__lema">Fundación Universidad Empresa de la Región de Murcia</span>
+      <div class="topbar__enlaces">
+        <a href="http://www.enae.es">ENAE</a>
+        <a href="contacto.html"><svg><use href="#i-mail"/></svg>Contacto</a>
+        <a href="https://www.fuem.es/en"><img src="img/en.png" alt="" class="bandera">English</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabecera y navegación -->
+  <header class="cabecera">
+    <div class="contenedor">
+      <a href="index.html" class="logo" aria-label="FUERM - Inicio">
+        <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__lista">
+          <li class="nav__item nav__item--activo">
+            <a class="nav__enlace" href="la-fundacion.html">La Fundación <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="presentacion.html">Presentación</a></li>
+              <li><a href="mision-y-vision.html">Misión y Visión</a></li>
+              <li><a href="patronato.html">Patronato</a></li>
+              <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
+              <li><a href="donde-estamos.html">Dónde estamos</a></li>
+              <li><a href="politica-de-calidad.html">Política de calidad</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a class="nav__enlace" href="innovacion.html">Innovación <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="innovacion-empresarial.html">Innovación empresarial</a></li>
+              <li><a href="programas-internacionales.html">Programas Internacionales</a></li>
+              <li><a href="programas-de-movilidad-transnacional.html">Programas de Movilidad Transnacional</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a class="nav__enlace" href="empleo.html">Empleo <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="https://www.enae.es/master/master-en-direccion-de-personas-y-gestion-de-recursos-humanos">Gestión de RRHH</a></li>
+              <li><a href="bolsa-de-empleo.html">Bolsa de empleo</a></li>
+              <li><a href="programa-de-practicas.html">Programa de Prácticas</a></li>
+              <li><a href="http://www.enae.es/alumnos/foros">Foros</a></li>
+              <li><a href="http://www.enae.es/autoempleo">Autoempleo</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a class="nav__enlace" href="enae-business-school.html">ENAE Business School <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=M%C3%A1ster">Masters</a></li>
+              <li><a href="http://www.enae.es/programas?tipo-educacion%5B%5D=Curso&amp;tipo-educacion%5B%5D=Seminarios">Cursos y Seminarios</a></li>
+              <li><a href="http://www.enae.es/empresas/formacion-a-medida">Formación a Medida</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a class="nav__enlace" href="empresas-socias.html">Empresas Socias <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="ventajas-de-asociarse.html">Ventajas de Asociarse</a></li>
+              <li><a href="http://www.enae.es/sobre-enae/reconocimiento/empresas-asociadas">Empresas Asociadas</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a class="nav__enlace" href="http://www.enae.es/actualidad">Actualidad <svg><use href="#i-chevron"/></svg></a>
+            <ul class="submenu">
+              <li><a href="http://www.enae.es/actualidad">Gabinete de Comunicación de ENAE</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a href="empresas-socias.html" class="btn btn--primario cabecera__cta">Asóciate</a>
+        <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <svg><use href="#i-menu"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cabecera de la página -->
+    <section class="portadilla portadilla--simple">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="la-fundacion.html">La Fundación</a></li>
+              <li aria-current="page">Dónde estamos</li>
+            </ol>
+          </nav>
+          <span class="etiqueta">La Fundación</span>
+          <h1>Dónde estamos</h1>
+          <p class="portadilla__texto">Edificio ENAE Business School, Campus Universitario de Espinardo, Murcia.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="seccion interior">
+      <div class="contenedor interior__rejilla">
+        <div class="interior__contenido">
+          <section class="bloque">
+            <h2>Cómo llegar</h2>
+            <div class="mapa"><iframe title="Mapa: Fundación Universidad Empresa, Campus de Espinardo" loading="lazy" src="https://www.google.com/maps?q=Fundaci%C3%B3n+Universidad+Empresa+de+la+Regi%C3%B3n+de+Murcia,+Campus+de+Espinardo&amp;output=embed"></iframe></div>
+            <p><a class="enlace-texto" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fundaci%C3%B3n+Universidad+Empresa+de+la+Regi%C3%B3n+de+Murcia">Ver mapa más grande</a></p>
+          </section>
+          <section class="bloque">
+            <h2>Fundación Universidad Empresa de la Región de Murcia</h2>
+            <ul class="datos">
+              <li><svg><use href="#i-pin"/></svg><span><strong>Dirección</strong><br>Edificio ENAE Business School<br>Campus universitario de Espinardo, 13.<br>30100 Murcia, España</span></li>
+              <li><svg><use href="#i-tel"/></svg><span><strong>Teléfono</strong><br><a href="tel:+34968899899">+34 968 899 899</a></span></li>
+              <li><svg><use href="#i-mail"/></svg><span><strong>E-mail</strong><br><a href="mailto:info@fuem.es">info@fuem.es</a></span></li>
+              <li><svg><use href="#i-blog"/></svg><span><strong>Twitter</strong><br><a href="http://twitter.com/enaebusiness" target="_blank" rel="noopener">@ENAEbusiness</a></span></li>
+            </ul>
+          </section>
+        </div>
+        <aside class="lateral" aria-label="Apartados de La Fundación">
+          <h2>La Fundación</h2>
+          <ul>
+            <li><a href="la-fundacion.html">La Fundación</a></li>
+            <li><a href="presentacion.html">Presentación</a></li>
+            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
+            <li><a href="patronato.html">Patronato</a></li>
+            <li><a href="http://www.enae.es/sobre-enae/reconocimiento/relaciones-internacionales">Reconocimiento</a></li>
+            <li><a href="donde-estamos.html" aria-current="page">Dónde estamos</a></li>
+            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Llamada a la acción -->
+    <section class="seccion" id="asociate">
+      <div class="contenedor">
+        <div class="cta">
+          <div>
+            <h2>¿Te interesa asociarte a la Fundación?</h2>
+            <p>
+              Actualmente contamos con más de 300 empresas e instituciones asociadas que disfrutan
+              de ventajas económicas, trato preferencial y formación personalizada, favoreciendo
+              además las sinergias y el networking entre las empresas.
+            </p>
+          </div>
+          <div class="cta__acciones">
+            <a href="ventajas-de-asociarse.html" class="btn btn--blanco">Ventajas de asociarse <svg><use href="#i-flecha"/></svg></a>
+            <a href="contacto.html" class="btn btn--transparente">Contacta con nosotros</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patronos y colaboradores -->
+    <section class="patronos" aria-label="Entidades colaboradoras">
+      <div class="contenedor">
+        <ul class="patronos__lista">
+          <li><a class="patrono p1" target="_blank" rel="noopener" href="http://www.camaramurcia.es" title="Cámara de Comercio de Murcia"></a></li>
+          <li><a class="patrono p2" target="_blank" rel="noopener" href="http://www.upct.es/" title="Universidad Politécnica de Cartagena (UPCT)"></a></li>
+          <li><a class="patrono p3" target="_blank" rel="noopener" href="http://www.um.es/" title="Universidad de Murcia"></a></li>
+          <li><a class="patrono p4" target="_blank" rel="noopener" href="http://www.bancosantander.es/" title="Banco Santander"></a></li>
+          <li><a class="patrono p5" target="_blank" rel="noopener" href="http://www.bankia.es" title="Bankia"></a></li>
+          <li><a class="patrono p6" target="_blank" rel="noopener" href="http://www.croem.es" title="Confederación Regional de Organizaciones Empresariales de Murcia (CROEM)"></a></li>
+          <li><a class="patrono p7" target="_blank" rel="noopener" href="http://www.grupofuertes.es" title="Grupo Fuertes"></a></li>
+          <li><a class="patrono p8" target="_blank" rel="noopener" href="https://www.repsol.es/es/" title="Repsol"></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__grid">
+        <div>
+          <a href="index.html" class="pie__logo">
+            <img src="img/logo-fuerm.png" alt="fuerm · Fundación Universidad Empresa Región de Murcia">
+          </a>
+          <p>Nexo de unión entre la universidad y la empresa en la Región de Murcia.</p>
+        </div>
+        <div>
+          <h4>La Fundación</h4>
+          <ul>
+            <li><a href="presentacion.html">Presentación</a></li>
+            <li><a href="mision-y-vision.html">Misión y Visión</a></li>
+            <li><a href="patronato.html">Patronato</a></li>
+            <li><a href="donde-estamos.html">Dónde estamos</a></li>
+            <li><a href="politica-de-calidad.html">Política de calidad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Áreas</h4>
+          <ul>
+            <li><a href="enae-business-school.html">ENAE Business School</a></li>
+            <li><a href="empleo.html">Empleo</a></li>
+            <li><a href="innovacion.html">Innovación</a></li>
+            <li><a href="empresas-socias.html">Empresas Socias</a></li>
+            <li><a href="http://www.enae.es/actualidad">Actualidad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul class="pie__contacto">
+            <li><svg><use href="#i-pin"/></svg>ENAE · Campus Universitario de Espinardo, Murcia</li>
+            <li><svg><use href="#i-tel"/></svg><a href="tel:+34968899899">968 899 899</a></li>
+            <li><svg><use href="#i-fax"/></svg>Fax: 868 88 41 33</li>
+            <li><svg><use href="#i-mail"/></svg><a href="mailto:info@fuem.es">info@fuem.es</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <span>© 2026 ENAE · Fundación Universidad Empresa de la Región de Murcia</span>
+        <nav>
+          <a href="aviso-legal.html">Aviso legal</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/vendor/anime.umd.min.js"></script>
+  <script src="js/animaciones.js"></script>
+</body>
+</html>
